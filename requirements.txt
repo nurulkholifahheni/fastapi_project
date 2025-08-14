@@ -1,0 +1,28 @@
+# Framework utama
+fastapi
+
+# Server ASGI
+uvicorn[standard]
+
+# Validasi & serialisasi data
+pydantic
+email-validator
+python-multipart
+
+# ORM & database
+sqlalchemy
+alembic
+psycopg2-binary
+
+# Keamanan & autentikasi
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==3.2.2
+python-dotenv
+
+# Testing
+pytest
+httpx
+
+# Utilitas tambahan
+typing-extensions
